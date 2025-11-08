@@ -618,7 +618,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                 role="presentation"
                 cellSpacing="0"
                 cellPadding="0"
-                border="0"
+                border={0}
                 width={650}
                 className="container"
                 style={{
@@ -642,7 +642,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                       role="presentation"
                       cellSpacing="0"
                       cellPadding="0"
-                      border="0"
+                      border={0}
                       width="100%"
                     >
                       <tr>
@@ -753,7 +753,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                             role="presentation"
                             cellSpacing="0"
                             cellPadding="0"
-                            border="0"
+                            border={0}
                             width="100%"
                           >
                             <tr>
@@ -827,7 +827,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                       role="presentation"
                       cellSpacing="0"
                       cellPadding="0"
-                      border="0"
+                      border={0}
                       width="100%"
                       className="mobile-grid"
                     >
@@ -960,7 +960,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                               role="presentation"
                               cellSpacing="0"
                               cellPadding="0"
-                              border="0"
+                              border={0}
                               width="100%"
                               height="100%"
                               style={{
@@ -984,7 +984,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                                     role="presentation"
                                     cellSpacing="0"
                                     cellPadding="0"
-                                    border="0"
+                                    border={0}
                                     width="100%"
                                     style={{ marginBottom: "18px" }}
                                   >
@@ -997,7 +997,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                                           role="presentation"
                                           cellSpacing="0"
                                           cellPadding="0"
-                                          border="0"
+                                          border={0}
                                           width={72}
                                           height={72}
                                           style={{
@@ -1094,7 +1094,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                               role="presentation"
                               cellSpacing="0"
                               cellPadding="0"
-                              border="0"
+                              border={0}
                               width="100%"
                               height="100%"
                               style={{
@@ -1118,7 +1118,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                                     role="presentation"
                                     cellSpacing="0"
                                     cellPadding="0"
-                                    border="0"
+                                    border={0}
                                     width="100%"
                                     style={{ marginBottom: "18px" }}
                                   >
@@ -1131,7 +1131,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                                           role="presentation"
                                           cellSpacing="0"
                                           cellPadding="0"
-                                          border="0"
+                                          border={0}
                                           width={72}
                                           height={72}
                                           style={{
@@ -1230,7 +1230,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                               role="presentation"
                               cellSpacing="0"
                               cellPadding="0"
-                              border="0"
+                              border={0}
                               width="100%"
                               height="100%"
                               style={{
@@ -1254,7 +1254,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                                     role="presentation"
                                     cellSpacing="0"
                                     cellPadding="0"
-                                    border="0"
+                                    border={0}
                                     width="100%"
                                     style={{ marginBottom: "18px" }}
                                   >
@@ -1267,7 +1267,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                                           role="presentation"
                                           cellSpacing="0"
                                           cellPadding="0"
-                                          border="0"
+                                          border={0}
                                           width={72}
                                           height={72}
                                           style={{
@@ -1364,7 +1364,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                               role="presentation"
                               cellSpacing="0"
                               cellPadding="0"
-                              border="0"
+                              border={0}
                               width="100%"
                               height="100%"
                               style={{
@@ -1388,7 +1388,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                                     role="presentation"
                                     cellSpacing="0"
                                     cellPadding="0"
-                                    border="0"
+                                    border={0}
                                     width="100%"
                                     style={{ marginBottom: "18px" }}
                                   >
@@ -1401,7 +1401,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
                                           role="presentation"
                                           cellSpacing="0"
                                           cellPadding="0"
-                                          border="0"
+                                          border={0}
                                           width={72}
                                           height={72}
                                           style={{
