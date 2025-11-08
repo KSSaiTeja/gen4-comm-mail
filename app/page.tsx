@@ -1,3 +1,5 @@
+import OneDayToGoEmail from "@/components/prospects/1day-to-go";
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-gray-100 py-8">
@@ -13,7 +15,7 @@ export default function Home() {
 
         {/* Email Preview Container */}
         <div className="bg-white rounded-lg shadow-lg overflow-hidden">
-          test mail
+          <OneDayToGoEmail recipientName="John Doe" waitlistUrl="https://savart.com/waitlist" spinwheelUrl="https://savart.com/spinwheel" />
         </div>
 
         {/* Preview Info */}

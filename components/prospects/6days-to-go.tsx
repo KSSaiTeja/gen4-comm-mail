@@ -819,7 +819,7 @@ const RewardsTeaserEmail = ({
                       />
                     </div>
 
-                    {/* Countdown Image
+                    {/* Banner Image */}
                     <div
                       style={{
                         marginBottom: "30px",
@@ -828,8 +828,8 @@ const RewardsTeaserEmail = ({
                       className="countdown-image-container"
                     >
                       <img
-                        src="https://i.ibb.co/tWjJfCM/7-Days-to-Go-v2.jpg"
-                        alt="7 Days to Go"
+                        src={images.banner6DaysToGo}
+                        alt="6 Days to Go"
                         width={600}
                         height="auto"
                         loading="eager"
@@ -843,7 +843,7 @@ const RewardsTeaserEmail = ({
                         }}
                         className="mobile-image"
                       />
-                    </div> */}
+                    </div>
 
                     {/* Premium Hero Section with Gradient Accent */}
                     <div

@@ -543,7 +543,7 @@ const FiveDaysToGoEmail = ({
                       style={{ marginBottom: "50px" }}
                     >
                       <img
-                        src="https://i.ibb.co/tFcTzss/5-Days-to-Go-Communication-Image.jpg"
+                        src={images.banner5DaysToGo}
                         alt="5 Days to Go"
                         width={600}
                         height="auto"

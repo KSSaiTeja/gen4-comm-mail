@@ -58,6 +58,46 @@ const IMAGE_MAP = {
     imgbUrl: "https://i.ibb.co/tMK6VJ4M/Help.png",
     path: "/gen4-emails/Help.png",
   },
+  banner1DayToGo: {
+    filename: "1-Day-s-to-go.jpg",
+    imgbUrl: "https://i.ibb.co/xKHdHP8n/1-Day-s-to-go.jpg",
+    path: "/gen4-emails/banners/1-Day-s-to-go.jpg",
+  },
+  banner2DaysToGo: {
+    filename: "2-Days-to-go.jpg",
+    imgbUrl: "https://i.ibb.co/xtQNP9Z2/2-Days-to-go.jpg",
+    path: "/gen4-emails/banners/2-Days-to-go.jpg",
+  },
+  banner3DaysToGo: {
+    filename: "3-Days-to-go.jpg",
+    imgbUrl: "https://i.ibb.co/7NZZvMgv/3-Days-to-go.jpg",
+    path: "/gen4-emails/banners/3-Days-to-go.jpg",
+  },
+  banner4DaysToGo: {
+    filename: "4-Days-to-go.jpg",
+    imgbUrl: "https://i.ibb.co/PZg21y6w/4-Days-to-go.jpg",
+    path: "/gen4-emails/banners/4-Days-to-go.jpg",
+  },
+  banner5DaysToGo: {
+    filename: "5-Days-to-go.jpg",
+    imgbUrl: "https://i.ibb.co/NdNcTB42/5-Days-to-go.jpg",
+    path: "/gen4-emails/banners/5-Days-to-go.jpg",
+  },
+  banner6DaysToGo: {
+    filename: "6-Days-to-go.jpg",
+    imgbUrl: "https://i.ibb.co/nq4QpP5g/6-Days-to-go.jpg",
+    path: "/gen4-emails/banners/6-Days-to-go.jpg",
+  },
+  banner7DaysToGo: {
+    filename: "7-Days-to-go.jpg",
+    imgbUrl: "https://i.ibb.co/HDKPS3tQ/7-Days-to-go.jpg",
+    path: "/gen4-emails/banners/7-Days-to-go.jpg",
+  },
+  banner8DaysToGo: {
+    filename: "8-Days-to-go.jpg",
+    imgbUrl: "https://i.ibb.co/Xf7W8MbS/8-Days-to-go.jpg",
+    path: "/gen4-emails/banners/8-Days-to-go.jpg",
+  },
 } as const;
 
 /**
@@ -119,6 +159,14 @@ export function getAllImageUrls() {
     fileIcon: getImageUrl("fileIcon"),
     coinIcon: getImageUrl("coinIcon"),
     helpIcon: getImageUrl("helpIcon"),
+    banner1DayToGo: getImageUrl("banner1DayToGo"),
+    banner2DaysToGo: getImageUrl("banner2DaysToGo"),
+    banner3DaysToGo: getImageUrl("banner3DaysToGo"),
+    banner4DaysToGo: getImageUrl("banner4DaysToGo"),
+    banner5DaysToGo: getImageUrl("banner5DaysToGo"),
+    banner6DaysToGo: getImageUrl("banner6DaysToGo"),
+    banner7DaysToGo: getImageUrl("banner7DaysToGo"),
+    banner8DaysToGo: getImageUrl("banner8DaysToGo"),
   };
 }
 

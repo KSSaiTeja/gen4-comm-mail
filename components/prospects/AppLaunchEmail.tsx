@@ -584,6 +584,7 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
         </style>
       </head>
       <body
+        {...({ bgcolor: "#000000" } as any)}
         style={{
           margin: 0,
           padding: 0,
@@ -597,6 +598,9 @@ const AppLaunchEmail = (imageUrls?: ImageUrls) => {
       >
         {/* Email Container - Pure Black */}
         <table
+          {...({
+            bgcolor: "#000000",
+          } as any)}
           role="presentation"
           cellSpacing="0"
           cellPadding="0"

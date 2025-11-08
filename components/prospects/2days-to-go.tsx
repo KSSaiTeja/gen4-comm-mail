@@ -343,14 +343,33 @@ const FourDaysToGoEmail = ({
                     }}
                     className="mobile-padding"
                   >
+                    {/* Logo */}
+                    <div style={{ marginBottom: "30px", textAlign: "center" }}>
+                      <img
+                        src={images.logo}
+                        alt="Savart Logo"
+                        width={135}
+                        height={42}
+                        loading="eager"
+                        style={{
+                          width: "135px",
+                          height: "42px",
+                          maxWidth: "135px",
+                          maxHeight: "42px",
+                          display: "block",
+                          margin: "0 auto",
+                        }}
+                      />
+                    </div>
+
                     {/* Banner Image */}
                     <div
                       className="banner-image-container"
                       style={{ marginBottom: "50px" }}
                     >
                       <img
-                        src="https://i.ibb.co/NdSp1wtP/4-Days-to-Go-Communication-Image.jpg"
-                        alt="4 Days to Go - Portfolio Simulation"
+                        src={images.banner4DaysToGo}
+                        alt="4 Days to Go"
                         width={600}
                         height="auto"
                         loading="eager"
