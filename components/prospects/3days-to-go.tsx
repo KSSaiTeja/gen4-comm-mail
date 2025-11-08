@@ -2,22 +2,22 @@
 import React from "react";
 import { getAllImageUrls } from "@/lib/email-images";
 
-// Premium 5 Days to Go Email for Savart Gen4
+// Premium 3 Days to Go Email for Savart Gen4
 // Super Premium Design with Premium Cards, Gradients, and UI/UX Laws Applied
 
 type ImageUrls = ReturnType<typeof getAllImageUrls>;
 
-interface FiveDaysToGoEmailProps {
+interface ThreeDaysToGoEmailProps {
   recipientName?: string;
   waitlistUrl?: string;
   imageUrls?: ImageUrls;
 }
 
-const FiveDaysToGoEmail = ({
+const ThreeDaysToGoEmail = ({
   recipientName = "Valued Supporter",
   waitlistUrl = "https://savart.com/waitlist",
   imageUrls,
-}: FiveDaysToGoEmailProps = {}) => {
+}: ThreeDaysToGoEmailProps = {}) => {
   // Use provided URLs or get from environment
   const images = imageUrls || getAllImageUrls();
 
@@ -543,8 +543,8 @@ const FiveDaysToGoEmail = ({
                       style={{ marginBottom: "50px" }}
                     >
                       <img
-                        src={images.banner5DaysToGo}
-                        alt="5 Days to Go"
+                        src={images.banner3DaysToGo}
+                        alt="3 Days to Go"
                         width={600}
                         height="auto"
                         loading="eager"
@@ -1642,4 +1642,4 @@ const FiveDaysToGoEmail = ({
   );
 };
 
-export default FiveDaysToGoEmail;
+export default ThreeDaysToGoEmail;

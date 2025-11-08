@@ -1,9 +1,7 @@
 "use client";
-
 import { useEffect, useState } from "react";
 import { render } from "@react-email/render";
-// import AppLaunchEmail from "@/components/prospects/AppLaunchEmail";
-import OneDayToGoEmail from "@/components/prospects/1day-to-go";
+import InactiveTwoDaysToGoEmail from "@/components/inactive-clients/2days-to-go";
 
 export default function Gen4EmailPreview() {
   const [emailHtml, setEmailHtml] = useState<string>("");
@@ -12,7 +10,7 @@ export default function Gen4EmailPreview() {
     // Render the email component to HTML string (async)
     const renderEmail = async () => {
       try {
-        const html = await render(OneDayToGoEmail()); // Will use local images for preview
+        const html = await render(InactiveTwoDaysToGoEmail()); // Will use local images for preview
         // Replace image URLs with local paths for preview
         const htmlWithLocalImages = html
           .replace(

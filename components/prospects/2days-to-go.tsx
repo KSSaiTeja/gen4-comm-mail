@@ -7,19 +7,19 @@ import { getAllImageUrls } from "@/lib/email-images";
 
 type ImageUrls = ReturnType<typeof getAllImageUrls>;
 
-interface FourDaysToGoEmailProps {
+interface TwoDaysToGoEmailProps {
   recipientName?: string;
   waitlistUrl?: string;
   spinwheelUrl?: string;
   imageUrls?: ImageUrls;
 }
 
-const FourDaysToGoEmail = ({
+const TwoDaysToGoEmail = ({
   recipientName = "Valued Supporter",
   waitlistUrl = "https://savart.com/waitlist",
   spinwheelUrl = "https://savart.com/spinwheel",
   imageUrls,
-}: FourDaysToGoEmailProps = {}) => {
+}: TwoDaysToGoEmailProps = {}) => {
   // Use provided URLs or get from environment
   const images = imageUrls || getAllImageUrls();
 
@@ -31,9 +31,7 @@ const FourDaysToGoEmail = ({
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
         <meta name="x-apple-disable-message-reformatting" />
-        <title>
-          Test your portfolio with Savart Gen4 mobile app - Savart
-        </title>
+        <title>Test your portfolio with Savart Gen4 mobile app - Savart</title>
         <style>
           {`
             /* Outlook-specific fixes */
@@ -910,5 +908,4 @@ const FourDaysToGoEmail = ({
   );
 };
 
-export default FourDaysToGoEmail;
-
+export default TwoDaysToGoEmail;

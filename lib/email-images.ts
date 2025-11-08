@@ -1,6 +1,6 @@
 /**
  * Email Image URL Configuration
- * 
+ *
  * This utility manages image URLs for emails, switching between:
  * - Testing: ImgBB or Vercel preview deployments
  * - Production: savart.com domain
@@ -16,7 +16,7 @@ const IMAGE_MAP = {
   text: {
     filename: "text.png",
     imgbUrl: "https://i.ibb.co/LXGZhMFk/text.png",
-    path: "/gen4-emails/Savart Gen4.svg", // Using SVG, but PNG exists
+    path: "/gen4-emails/Savart Gen4.png", // Using SVG, but PNG exists
   },
   maskGroup: {
     filename: "Mask-group.png",
@@ -169,4 +169,3 @@ export function getAllImageUrls() {
     banner8DaysToGo: getImageUrl("banner8DaysToGo"),
   };
 }
-

@@ -7,8 +7,8 @@ import FourDaysToGoEmail from "@/components/prospects/2days-to-go";
 import FiveDaysToGoEmail from "@/components/prospects/3days-to-go";
 import SixDaysToGoEmail from "@/components/prospects/4days-to-go";
 import EightDaysToGoEmail from "@/components/prospects/5days-to-go";
-import RewardsTeaserEmail from "@/components/prospects/6days-to-go";
-import SevenDaysToGoEmail from "@/components/prospects/7days-to-go";
+import RewardsTeaserEmail from "@/components/prospects/7days-to-go";
+import SevenDaysToGoEmail from "@/components/prospects/6days-to-go";
 import InactiveLaunchDayEmail from "@/components/inactive-clients/launch-day";
 import InactiveOneDayToGoEmail from "@/components/inactive-clients/1day-to-go";
 import InactiveTwoDaysToGoEmail from "@/components/inactive-clients/2days-to-go";
@@ -64,8 +64,9 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
     defaultSubject: "Savart Gen4 Launch - Your Future of Investing",
     defaultFrom: process.env.RESEND_FROM_EMAIL,
     render: async ({ props }) => {
-      const imageOverrides = (props?.imageUrls ??
-        props?.images) as ReturnType<typeof getAllImageUrls> | undefined;
+      const imageOverrides = (props?.imageUrls ?? props?.images) as
+        | ReturnType<typeof getAllImageUrls>
+        | undefined;
       const images = imageOverrides ?? getAllImageUrls();
       const element = AppLaunchEmail(images);
       return renderEmail(element);
@@ -78,9 +79,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Early teaser inviting prospects to the waitlist and rewarding referrals.",
     defaultSubject: "Earn Savart Coins — Invite Friends & Multiply Rewards",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof SevenDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof SevenDaysToGoEmail>[0]>(props);
       const element = SevenDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -88,12 +88,12 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
   "prospect-6-days": {
     id: "prospect-6-days",
     label: "Prospect Sequence – 6 Days To Go",
-    description: "Rewards teaser email highlighting benefits and loyalty tiers.",
+    description:
+      "Rewards teaser email highlighting benefits and loyalty tiers.",
     defaultSubject: "Unlock Savart Coins & Tiered Rewards With Gen4",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof RewardsTeaserEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof RewardsTeaserEmail>[0]>(props);
       const element = RewardsTeaserEmail(templateProps);
       return renderEmail(element);
     },
@@ -105,9 +105,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Experience-focused email showing off the Gen4 interface and portfolio tools.",
     defaultSubject: "Experience Savart Gen4 — Your Portfolio’s Best Ally",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof EightDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof EightDaysToGoEmail>[0]>(props);
       const element = EightDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -119,9 +118,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Value-driven email framing the final stretch before Gen4 availability.",
     defaultSubject: "4 Days To Gen4 — Maximise Your Investing Edge",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof SixDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof SixDaysToGoEmail>[0]>(props);
       const element = SixDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -133,9 +131,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Countdown email emphasising urgency with feature highlights and testimonials.",
     defaultSubject: "3 Days Left — Secure Your Spot For Savart Gen4",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof FiveDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof FiveDaysToGoEmail>[0]>(props);
       const element = FiveDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -147,9 +144,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Final pre-launch push with portfolio simulation call-to-action.",
     defaultSubject: "2 Days To Gen4 — Test Your Portfolio Today",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof FourDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof FourDaysToGoEmail>[0]>(props);
       const element = FourDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -162,9 +158,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
     defaultSubject:
       "Last chance to spin & secure launch rewards — Gen4 lands soon",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof OneDayToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof OneDayToGoEmail>[0]>(props);
       const element = OneDayToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -177,9 +172,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
     defaultSubject:
       "Your portfolio deserves a second look — Savart Gen4 can help",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof InactiveSevenDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof InactiveSevenDaysToGoEmail>[0]>(props);
       const element = InactiveSevenDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -189,11 +183,11 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
     label: "Inactive Clients – 6 Days To Go",
     description:
       "Rewards-focused message with bonus Spinwheel entries for returning users.",
-    defaultSubject: "Come back and win — exclusive rewards for returning customers",
+    defaultSubject:
+      "Come back and win — exclusive rewards for returning customers",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof InactiveSixDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof InactiveSixDaysToGoEmail>[0]>(props);
       const element = InactiveSixDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -203,11 +197,11 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
     label: "Inactive Clients – 5 Days To Go",
     description:
       "Gift-focused email encouraging return alongside boosting someone else’s investing journey.",
-    defaultSubject: "Gift a subscription — bring someone into smarter investing",
+    defaultSubject:
+      "Gift a subscription — bring someone into smarter investing",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof InactiveFiveDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof InactiveFiveDaysToGoEmail>[0]>(props);
       const element = InactiveFiveDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -219,9 +213,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Low-commitment simulation to showcase Gen4 guidance before renewing.",
     defaultSubject: "Preview Gen4 advice — no commitment, just clarity",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof InactiveFourDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof InactiveFourDaysToGoEmail>[0]>(props);
       const element = InactiveFourDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -233,9 +226,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Persona-driven message inviting clients to rediscover their investing style.",
     defaultSubject: "Rediscover your investing persona — start fresh with Gen4",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof InactiveThreeDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof InactiveThreeDaysToGoEmail>[0]>(props);
       const element = InactiveThreeDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -247,9 +239,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Referral-led reminder rewarding returning users for bringing friends back.",
     defaultSubject: "Refer and get rewarded — bring friends back with you",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof InactiveTwoDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof InactiveTwoDaysToGoEmail>[0]>(props);
       const element = InactiveTwoDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -261,9 +252,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Final reactivation push highlighting guaranteed launch rewards.",
     defaultSubject: "Final chance to rejoin & claim launch rewards",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof InactiveOneDayToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof InactiveOneDayToGoEmail>[0]>(props);
       const element = InactiveOneDayToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -275,9 +265,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Launch announcement inviting inactive clients to renew and claim rewards.",
     defaultSubject: "Savart Gen4 is live — rejoin now and claim your reward",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof InactiveLaunchDayEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof InactiveLaunchDayEmail>[0]>(props);
       const element = InactiveLaunchDayEmail(templateProps);
       return renderEmail(element);
     },
@@ -287,11 +276,11 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
     label: "Active Clients – 15 Days To Go",
     description:
       "Early heads-up for current subscribers covering the upcoming Gen4 app update.",
-    defaultSubject: "You’re first in line — Savart Gen4 is arriving in your app",
+    defaultSubject:
+      "You’re first in line — Savart Gen4 is arriving in your app",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof ActiveFifteenDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof ActiveFifteenDaysToGoEmail>[0]>(props);
       const element = ActiveFifteenDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -303,9 +292,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Highlights faster dashboards and navigation improvements for existing users.",
     defaultSubject: "Faster dashboards & sharper insights — what’s new in Gen4",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof ActiveThirteenDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof ActiveThirteenDaysToGoEmail>[0]>(props);
       const element = ActiveThirteenDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -317,9 +305,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Introduces the new interactive portfolio review for active subscribers.",
     defaultSubject: "Smarter portfolio reviews powered by Savart Gen 4",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof ActiveElevenDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof ActiveElevenDaysToGoEmail>[0]>(props);
       const element = ActiveElevenDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -331,9 +318,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Focuses on Investment Persona personalisation for current members.",
     defaultSubject: "Meet your Investment Persona — invest in alignment",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof ActiveNineDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof ActiveNineDaysToGoEmail>[0]>(props);
       const element = ActiveNineDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -341,13 +327,11 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
   "active-7-days": {
     id: "active-7-days",
     label: "Active Clients – 7 Days To Go",
-    description:
-      "Rewards preview detailing Savart Coins and referral perks.",
+    description: "Rewards preview detailing Savart Coins and referral perks.",
     defaultSubject: "Earn more value — Savart Coins and referral perks",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof ActiveSevenDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof ActiveSevenDaysToGoEmail>[0]>(props);
       const element = ActiveSevenDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -355,13 +339,11 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
   "active-5-days": {
     id: "active-5-days",
     label: "Active Clients – 5 Days To Go",
-    description:
-      "Promotes the Gen4 newsletter and first-use tips.",
+    description: "Promotes the Gen4 newsletter and first-use tips.",
     defaultSubject: "What to expect — Gen4 newsletter & first-use tips",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof ActiveFiveDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof ActiveFiveDaysToGoEmail>[0]>(props);
       const element = ActiveFiveDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -373,9 +355,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Final reminder for subscribers to prep devices before the update.",
     defaultSubject: "Gen4 update coming in 2 days — be ready",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof ActiveTwoDaysToGoEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof ActiveTwoDaysToGoEmail>[0]>(props);
       const element = ActiveTwoDaysToGoEmail(templateProps);
       return renderEmail(element);
     },
@@ -387,9 +368,8 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
       "Launch announcement guiding current subscribers to explore the update.",
     defaultSubject: "Savart Gen4 is live — open your updated app now",
     render: async ({ props }) => {
-      const templateProps = extractProps<Parameters<
-        typeof ActiveLaunchDayEmail
-      >[0]>(props);
+      const templateProps =
+        extractProps<Parameters<typeof ActiveLaunchDayEmail>[0]>(props);
       const element = ActiveLaunchDayEmail(templateProps);
       return renderEmail(element);
     },
@@ -397,5 +377,3 @@ export const EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> = {
 };
 
 export type EmailTemplateId = keyof typeof EMAIL_TEMPLATES;
-
-

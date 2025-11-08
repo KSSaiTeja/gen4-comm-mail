@@ -7,17 +7,17 @@ import { getAllImageUrls } from "@/lib/email-images";
 
 type ImageUrls = ReturnType<typeof getAllImageUrls>;
 
-interface EightDaysToGoEmailProps {
+interface FiveDaysToGoEmailProps {
   recipientName?: string;
   waitlistUrl?: string;
   imageUrls?: ImageUrls;
 }
 
-const EightDaysToGoEmail = ({
+const FiveDaysToGoEmail = ({
   recipientName = "Valued Supporter",
   waitlistUrl = "https://savart.com/waitlist",
   imageUrls,
-}: EightDaysToGoEmailProps = {}) => {
+}: FiveDaysToGoEmailProps = {}) => {
   // Use provided URLs or get from environment
   const images = imageUrls || getAllImageUrls();
 
@@ -591,7 +591,7 @@ const EightDaysToGoEmail = ({
                       }}
                     >
                       <img
-                        src={images.banner8DaysToGo}
+                        src={images.banner5DaysToGo}
                         alt="8 Days to Go"
                         width={600}
                         height="auto"
@@ -1298,4 +1298,4 @@ const EightDaysToGoEmail = ({
   );
 };
 
-export default EightDaysToGoEmail;
+export default FiveDaysToGoEmail;
